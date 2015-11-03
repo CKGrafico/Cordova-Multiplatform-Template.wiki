@@ -8,4 +8,4 @@ Also you can `Clear Cordova cache` Go to Tools --> Options --> Tools for Apache 
 
 ####3. Problems with default:scss (Promises, etc..)
 https://github.com/CKGrafico/Cordova-Multiplatform-Template/issues/20
-You have different version of nodejs on Visual Studio, [check this solution](http://blogs.msdn.com/b/webdev/archive/2015/03/19/customize-external-web-tools-in-visual-studio-2015.aspx).
+ you have different version of nodejs on Visual Studio, [check this solution](http://blogs.msdn.com/b/webdev/archive/2015/03/19/customize-external-web-tools-in-visual-studio-2015.aspx).
