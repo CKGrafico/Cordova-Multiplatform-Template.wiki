@@ -1,4 +1,5 @@
 ####1. Problems with gulp tasks on Visual Studio
+If you have problems like "Promise is not defined" or similar...
 **Gabriel Grajea** solved this error with the [following link](http://buli.waw.pl/update-node-js-integrated-with-visual-studio-2015).
 
 ####2. Using Visual Studio I've some errors but I don't know what happens
